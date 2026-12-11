@@ -1,4 +1,4 @@
-# Lab 7 - React Native Input Components
+﻿# Lab 7 - React Native Input Components
 
 An Expo app demonstrating controlled text inputs, a counter, a pressed-state `Pressable`, a dark mode `Switch`, a native `Alert`, and a five-item `FlatList`.
 
